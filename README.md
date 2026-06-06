@@ -84,7 +84,7 @@ Drag and drop burp.crt into the running emulator.
 
 Go to Settings → Security → Encryption & credentials → Install a certificate → CA certificate.
 
-https://lab3-5.png
+ ![Burp HTTP history](lab3-5.png) 
 Figure 4: Choosing to install a CA certificate.
 
 Select the burp.crt file, name it (e.g., Burp CA), and confirm.
@@ -102,7 +102,7 @@ Submit a form on the target website (e.g., login page).
 Use dummy credentials (e.g., admin / admin).
 The request will be paused in Burp.
 
-https://lab3-3.png
+ ![Burp HTTP history](lab3-3.png) 
 *Figure 5: Raw intercepted HTTP request (notice multiple Sec-Fetch-User headers – an anomaly illustration).*
 
 Use the Inspector to examine details:
@@ -111,7 +111,7 @@ Request headers (User-Agent, Referer, Cookie, etc.)
 
 Request body parameters (username, password, viewstate, etc.)
 
-https://lab3-4.png
+ ![Burp HTTP history](lab3-4.png) 
 Figure 6: Inspector view displaying POST parameters (tbUsername, tbPassword, _VIEWSTATE, etc.).
 
 Forward the request to see the server response
@@ -123,13 +123,17 @@ Context: Date, environment (emulator type, host IP, target URL).
 
 Evidence:
 
-Proxy configuration on Android (lab3-6.png)
+Proxy configuration on Android  ![Burp HTTP history](lab3-6.png) 
 
-Burp HTTP history (lab3-2.png)
 
-Intercepted request (lab3-3.png or lab3-4.png)
+Burp HTTP history ( ![Burp HTTP history](lab3-2.png) 
 
-CA certificate installation (lab3-5.png)
+
+Intercepted request  ![Burp HTTP history](lab3-4.png) 
+
+
+CA certificate installation  ![Burp HTTP history](lab3-5.png) 
+
 
 Observations:
 
